@@ -1,0 +1,6 @@
+numpy>=1.24
+pillow>=10
+
+# Optional, Apple Silicon only, for the two MLX drivers.
+# Weights are not installed by this file; point the drivers at a local directory.
+# mlx-lm
